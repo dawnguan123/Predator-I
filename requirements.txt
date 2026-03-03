@@ -1,0 +1,8 @@
+# Predator-I 依赖
+
+# 核心依赖
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# 可选：如果使用 magic-pdf
+# magic-pdf>=0.7.0
