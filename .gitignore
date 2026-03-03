@@ -1,0 +1,46 @@
+# 忽略敏感配置文件（包含明文密钥）
+openclaw.json
+.env
+.env.local
+credentials/
+*.json.lock
+
+# 状态文件
+state/
+
+# 忽略大型依赖和临时文件
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 媒体文件
+media/
+
+# 报告文件
+Predator_Report_*.md
+
+# 备份文件
+*.bak
+*.bak.1
+*.bak.2
+*.bak.3
+*.bak.4
+
+# 代理配置（本地）
+.proxy_env
+
+# OpenClaw 内部文件
+agents/
+cron/
+canvas/
+devices/
+extensions/
+identity/
+skills/
+cache/
+update-check.json
+openclaw_config.py
+openclaw.json.example
