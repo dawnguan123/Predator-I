@@ -60,8 +60,8 @@ from core.entropy_calculator import (
 
 # API Keys
 # TODO: 使用环境变量或 .env 文件存储，不要硬编码
-EXA_API_KEY = os.environ.get("EXA_API_KEY", "YOUR_EXA_API_KEY")
-MINIMAX_API_KEY = os.environ.get("MINIMAX_API_KEY", "YOUR_MINIMAX_API_KEY")
+EXA_API_KEY = os.environ.get("EXA_API_KEY", "cdd5c4fa-7eaa-4d07-bb32-a0610c7d7461")
+MINIMAX_API_KEY = os.environ.get("MINIMAX_API_KEY", "sk-cp-QgFKvN7TycJIlAxQGaHIMihzqvSw_c4R1fd9qrtlWZBwUKbA9lu9g2ZT9Ldv9bW76kP3tBR_HIm_ENldJTJL04pQaSGH48VtFtDlaAYaOzHUTK1jTttpgdU")
 
 
 class AnalystAgent:

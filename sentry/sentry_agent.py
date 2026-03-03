@@ -28,7 +28,7 @@ from core.memory_manager import write_candidates, read_candidates
 
 # API Keys
 # TODO: 使用环境变量或 .env 文件存储，不要硬编码
-EXA_API_KEY = os.environ.get("EXA_API_KEY", "YOUR_EXA_API_KEY")
+EXA_API_KEY = os.environ.get("EXA_API_KEY", "cdd5c4fa-7eaa-4d07-bb32-a0610c7d7461")
 
 
 class SentryAgent:

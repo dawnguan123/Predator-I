@@ -32,7 +32,7 @@ from core.entropy_calculator import calculate_final_score
 
 # API Keys
 # TODO: 使用环境变量或 .env 文件存储，不要硬编码
-POLYGON_API_KEY = os.environ.get("POLYGON_API_KEY", "YOUR_POLYGON_API_KEY")
+POLYGON_API_KEY = os.environ.get("POLYGON_API_KEY", "2VFtN_xs948dKsfNDFu8wJW27gctO0sO")
 
 
 class VerifierAgent:
